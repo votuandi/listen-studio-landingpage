@@ -366,10 +366,10 @@ export default function HomePage() {
         <div className="max-w-5xl mx-auto px-4 sm:px-6">
           <div className="text-center max-w-2xl mx-auto space-y-3 mb-14">
             <span className="inline-block px-4 py-1.5 rounded-full bg-white text-brandGreen-text border border-[#B2EBC9] text-xs font-bold uppercase tracking-wider">
-              Minh bạch · Không phí định kỳ
+              Minh bạch · Chỉ 99.000 VNĐ/năm
             </span>
             <h2 className="font-heading font-extrabold text-3xl sm:text-4xl text-ink">
-              Dùng thử miễn phí, nâng cấp Pro chỉ một lần duy nhất
+              Dùng thử miễn phí, nâng cấp Pro chỉ 99.000đ/năm
             </h2>
           </div>
 
@@ -394,7 +394,7 @@ export default function HomePage() {
                 <ul className="space-y-3 text-sm text-ink">
                   {[
                     "Tạo tối đa 10 bài nghe trên thiết bị",
-                    "Đầy đủ 28 giọng Anh–Mỹ chạy offline",
+                    "Tải và sử dụng gói giọng đọc Cơ bản (gói Nhẹ) offline",
                     "Hội thoại 2–4 nhân vật & tuỳ chỉnh đề thi",
                     "Xuất MP3, M4A, WAV & transcript PDF",
                     "Không quảng cáo, không cần tài khoản",
@@ -417,7 +417,7 @@ export default function HomePage() {
             {/* Pro Tier */}
             <div className="bg-white rounded-cardLg border-2 border-primary p-8 shadow-ls-card-lg relative flex flex-col justify-between">
               <span className="absolute -top-3.5 right-6 px-4 py-1 rounded-full bg-brandOrange text-brandOrange-on text-xs font-extrabold shadow-sm">
-                MUA 1 LẦN · DÙNG TRỌN ĐỜI
+                TIẾT KIỆM · CHỈ ~8.250Đ/THÁNG
               </span>
               <div className="space-y-5">
                 <div>
@@ -431,16 +431,16 @@ export default function HomePage() {
                     <span className="font-heading font-extrabold text-4xl text-primary">
                       99.000đ
                     </span>
-                    <span className="text-sm text-muted">/ mua một lần duy nhất</span>
+                    <span className="text-sm text-muted">/ năm</span>
                   </div>
                 </div>
                 <ul className="space-y-3 text-sm text-ink">
                   {[
                     "Tạo bài nghe KHÔNG GIỚI HẠN số lượng",
-                    "Toàn bộ tính năng trên iOS & Android",
-                    "Thanh toán an toàn qua App Store / Google Play",
-                    "Khôi phục giao dịch dễ dàng khi đổi máy",
-                    "Không gia hạn tự động, không phí ẩn hàng tháng",
+                    "Mở khoá tải gói giọng đọc Chuẩn (Anh–Anh & Anh–Mỹ)",
+                    "Đầy đủ tính năng trên iOS & Android, chạy 100% offline",
+                    "Thanh toán & quản lý gia hạn qua App Store / Google Play",
+                    "Huỷ gia hạn bất cứ lúc nào, khôi phục dễ dàng khi đổi máy",
                   ].map((line) => (
                     <li key={line} className="flex items-start gap-2.5">
                       <CheckCircle2 className="w-5 h-5 text-primary shrink-0 mt-0.5" />
@@ -453,7 +453,7 @@ export default function HomePage() {
                 href="#tai-ung-dung"
                 className="tactile-btn mt-8 w-full text-center py-3.5 rounded-btn bg-primary text-white font-bold shadow-btn-primary"
               >
-                Tải app &amp; Mở khoá Pro
+                Tải app &amp; Nâng cấp Pro
               </Link>
             </div>
           </div>

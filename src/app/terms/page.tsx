@@ -90,24 +90,25 @@ export default function TermsPage() {
           </h2>
           <ul className="list-disc pl-5 space-y-2 text-muted">
             <li>
-              Gói Miễn phí cho phép bạn tạo tối đa 10 bài nghe trên thiết bị.
+              Gói Miễn phí cho phép bạn tạo tối đa 10 bài nghe trên thiết bị và
+              sử dụng gói giọng đọc Cơ bản (gói Nhẹ).
             </li>
             <li>
-              Gói Pro mở khoá tính năng tạo bài nghe không giới hạn trên cả nền
-              tảng Android và iOS với hình thức mua một lần mức giá 99.000 VNĐ
-              (hoặc mức giá quy đổi hiển thị tại thời điểm thanh toán trên
-              Google Play / App Store).
+              Gói Pro mở khoá tính năng tạo bài nghe không giới hạn và tải gói
+              giọng đọc Chuẩn (Anh–Mỹ) trên cả nền tảng Android và iOS với gói
+              thuê bao hằng năm mức giá 99.000 VNĐ/năm (hoặc mức giá quy đổi
+              hiển thị tại thời điểm thanh toán trên Google Play / App Store).
             </li>
             <li>
-              Toàn bộ giao dịch thanh toán, xuất hoá đơn và yêu cầu hoàn tiền
-              đối với gói Pro được thực hiện thông qua Apple App Store (trên
-              iOS) hoặc Google Play (trên Android) theo chính sách của từng kho
-              ứng dụng và quyền lợi của người tiêu dùng theo Luật Bảo vệ quyền
-              lợi người tiêu dùng năm 2023.
+              Toàn bộ giao dịch thanh toán, gia hạn, huỷ gói, xuất hoá đơn và
+              yêu cầu hoàn tiền đối với gói Pro được thực hiện thông qua Apple
+              App Store (trên iOS) hoặc Google Play (trên Android) theo chính
+              sách của từng kho ứng dụng và quyền lợi của người tiêu dùng theo
+              Luật Bảo vệ quyền lợi người tiêu dùng năm 2023.
             </li>
             <li>
               Bạn có thể sử dụng chức năng Khôi phục giao dịch trên cùng tài
-              khoản App Store hoặc Google Play đã mua.
+              khoản App Store hoặc Google Play đã đăng ký.
             </li>
             <li>
               Mã ưu đãi / mã quà tặng (Redeem) do nhà phát triển phát hành chỉ

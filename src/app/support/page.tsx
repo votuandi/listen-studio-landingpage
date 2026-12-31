@@ -19,15 +19,15 @@ import { siteConfig } from "@/lib/site-config";
 const FAQS = [
   {
     q: "Ứng dụng có cần kết nối Internet khi tạo bài nghe không?",
-    a: "Không. Bạn chỉ cần mạng một lần duy nhất để tải gói giọng đọc (gói Chuẩn 28 giọng hoặc gói Nhẹ). Sau khi tải xong, toàn bộ việc soạn thảo, tạo âm thanh, nghe phát và xuất MP3/PDF đều hoạt động 100% offline ngay trên điện thoại.",
+    a: "Không. Bạn chỉ cần mạng một lần duy nhất để tải gói giọng đọc (gói Cơ bản / Nhẹ cho bản Miễn phí, hoặc gói Chuẩn Anh–Mỹ cho Gói Pro). Sau khi tải xong, toàn bộ việc soạn thảo, tạo âm thanh, nghe phát và xuất MP3/PDF đều hoạt động 100% offline ngay trên điện thoại.",
   },
   {
     q: "Làm thế nào để sửa cách đọc tên riêng, từ viết tắt hoặc chữ số?",
     a: "Trong mục Cài đặt → Từ điển phát âm, bạn có thể thêm quy tắc đọc riêng cho từng từ (ví dụ: IELTS, Mr., tên riêng tiếng Việt) hoặc dùng thẻ đọc trực tiếp trong trình soạn thảo. Khi sửa một câu, app chỉ cần tạo lại đúng câu đó.",
   },
   {
-    q: "Tôi đã mua Gói Pro nhưng đổi điện thoại mới thì khôi phục bằng cách nào?",
-    a: "Bạn chỉ cần đăng nhập đúng tài khoản Apple ID (trên iOS) hoặc Google Play (trên Android) đã dùng để mua trước đó, sau đó vào Cài đặt → Nâng cấp Pro → bấm 'Khôi phục giao dịch'. Gói Pro sẽ được kích hoạt lại ngay mà không bị tính phí lại.",
+    q: "Tôi đã đăng ký Gói Pro (99.000 VNĐ/năm) nhưng đổi điện thoại mới thì khôi phục bằng cách nào?",
+    a: "Bạn chỉ cần đăng nhập đúng tài khoản Apple ID (trên iOS) hoặc Google Play (trên Android) đang có gói Pro còn hiệu lực, sau đó vào Cài đặt → Gói Pro → bấm 'Khôi phục giao dịch'. Gói Pro sẽ được kích hoạt lại ngay mà không bị tính phí lại.",
   },
   {
     q: "File MP3 xuất ra có phát được trên loa kéo hoặc USB trường học không?",
@@ -43,7 +43,7 @@ const QUICK_GUIDES = [
   {
     icon: Volume2,
     title: "Tải gói giọng đọc offline",
-    desc: "Vào Cài đặt → Gói giọng đọc để tải gói Chuẩn (28 giọng Anh–Mỹ) hoặc gói Nhẹ cho máy dung lượng thấp.",
+    desc: "Vào Cài đặt → Gói giọng đọc để tải gói Cơ bản (Nhẹ) miễn phí hoặc gói Chuẩn (Anh–Mỹ) dành cho Gói Pro.",
     tone: "bg-primary-soft text-primary",
   },
   {
