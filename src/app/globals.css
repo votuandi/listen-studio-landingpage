@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    color: #2A1F4D;
+    background: #FFFFFF;
+    font-family: var(--font-be-vietnam), system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-baloo), system-ui, sans-serif;
+  }
+}
+
+.bg-hero-pastel {
+  background: linear-gradient(150deg, #E3D6FF 0%, #F6F0FF 35%, #FFEBDD 72%, #FFFFFF 100%);
+}
+
+.bg-section-purple {
+  background: linear-gradient(180deg, #EFE8FF 0%, #F9F6FF 45%, #FFFFFF 100%);
+}
+
+.bg-section-orange {
+  background: linear-gradient(180deg, #FFE8D6 0%, #FFF7F0 45%, #FFFFFF 100%);
+}
+
+.bg-section-green {
+  background: linear-gradient(180deg, #DCF6E8 0%, #F3FCF7 45%, #FFFFFF 100%);
+}
+
+.tactile-btn {
+  transition: transform 140ms ease, box-shadow 140ms ease, filter 140ms ease;
+}
+
+.tactile-btn:hover {
+  filter: brightness(1.03);
+}
+
+.tactile-btn:active {
+  transform: translateY(4px);
+  box-shadow: none !important;
+}
